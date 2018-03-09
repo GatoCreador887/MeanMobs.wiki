@@ -1,2 +1,2 @@
 # Welcome to the Mean Mobs wiki!
-There isn't much to learn here yet, but the config is a bit complicated! Learn about it at 
+There isn't much to learn here yet, but the config is a bit complicated! Learn about it at the [Configuration](https://github.com/GatoCreador887/meanmobs/wiki/Configuration) page.
