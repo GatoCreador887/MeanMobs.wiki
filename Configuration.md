@@ -10,4 +10,9 @@ In detail:
 |Mainhand|The item in the mob's mainhand, such as `minecraft:apple`|
 |Offhand|The item in the mob's offhand, such as `minecraft:apple`|
 |Feet|The item on the mob's feet, such as `minecraft:iron_boots`|
-|Feet|The item on the mob's feet, such as `minecraft:iron_boots`|
+|Legs|The item on the mob's legs, such as `minecraft:iron_leggings`|
+|Chest|The item on the mob's chest, such as `minecraft:iron_chestplate`|
+|Head|The item on the mob's head, such as `minecraft:iron_helmet`|
+|Speed boost multiplier|The speed boost of mobs spawned with this preset is multiplied by this value|
+|Follow range boost multiplier|The follow range boost of mobs spawned with this preset is multiplied by this value|
+|Health boost multiplier|The health boost of mobs spawned with this preset is multiplied by this value|
