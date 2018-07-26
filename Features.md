@@ -8,6 +8,7 @@
 * Zombies and Skeletons can use "Gear Presets" which are defined in the [configuration](https://github.com/GatoCreador887/MeanMobs/wiki/Configuration)
 * Zombies, Skeletons and Spiders attack Villagers*****
 * Spiders attack Witches
+* Zombies, Skeletons, Spiders, and Blaze get some speed/follow range/health boosts when they spawn
 * Endless night mode
 * Apocalypse mode
 
