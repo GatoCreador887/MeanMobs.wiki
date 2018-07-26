@@ -5,6 +5,7 @@
 * Zombies and Skeletons can pick up items**
 * Zombies and Skeletons shelter from sunlight***
 * Zombies and Skeletons can summon assistance****
+* Zombies and Skeletons can use "Gear Presets" which are defined in the config
 * Zombies, Skeletons and Spiders attack Villagers*****
 * Spiders attack Witches
 * Endless night mode
