@@ -1,0 +1,17 @@
+### Here's a complete list of all the features of the mod:
+* Zombies and Skeletons can break wooden doors with their hands and iron doors if they have pickaxes*
+* Zombies and Skeletons can break wooden trapdoors
+* Zombies and Skeletons can break torches
+* Zombies and Skeletons can pick up items**
+* Zombies and Skeletons shelter from sunlight***
+* Zombies and Skeletons can summon assistance****
+* Zombies, Skeletons and Spiders attack Villagers*****
+* Spiders attack Witches
+* Endless night mode
+* Apocalypse mode
+
+*Some zombies can break wooden doors in Vanilla<br>
+**Some zombies and skeletons can pick up loot in Vanilla<br>
+***Skeletons already shelter in Vanilla<br>
+****Some zombies can summon assistance in Vanilla<br>
+*****Zombies already attack villagers in Vanilla
